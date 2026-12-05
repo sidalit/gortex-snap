@@ -1,6 +1,6 @@
 name: gortex
 base: core26
-version: '0.64.11'
+version: '0.64.12'
 title: Gortex
 icon: snap/gui/gortex.png
 summary: Code intelligence, repository graphs and MCP tools for AI agents

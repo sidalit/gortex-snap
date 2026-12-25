@@ -5,14 +5,31 @@ title: Gortex
 icon: snap/gui/gortex.png
 summary: Code intelligence, repository graphs and MCP tools for AI agents
 description: |
-  Gortex indexes repositories into a local knowledge graph and exposes
-  symbol search, call graphs, impact analysis, refactoring and semantic
-  search through its CLI and MCP server. One per-user daemon can serve
-  multiple repositories, with optional HTTP access and model providers.
+  Gortex indexes repositories into a local knowledge graph and exposes symbol
+  search, call graphs, impact analysis, refactoring and semantic search
+  through its CLI and MCP server. One daemon per user can serve multiple
+  repositories.
 
-  This strictly confined snap includes Git and the built-in parsers and
-  embedding models. Host language servers, SDKs and coding-agent executables
-  are not available. Configure your MCP client to run gortex mcp manually.
+  **Getting started**
+
+  Add a project and start the daemon:
+
+     gortex track ~/Projects/my-app
+     gortex daemon start --detach
+     gortex daemon status
+
+  To use it from an AI agent, set /snap/bin/gortex as the MCP server command
+  in your client, with mcp as its argument.
+
+  **Settings**
+
+  Global settings go in ~/snap/gortex/common/config/gortex/config.yaml and
+  project settings in .gortex.yaml.
+
+  **Access**
+
+  Gortex can index projects in your home directory. Language servers, SDKs and
+  coding agents installed on your system are not available to it.
 license: Apache-2.0
 grade: stable
 confinement: strict
